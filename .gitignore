@@ -55,6 +55,7 @@ Thumbs.db
 .env
 
 # Large dataset files (optional - you may want to exclude these)
+dataset-merged.json
 # *.json
 # dataset*.json
 
